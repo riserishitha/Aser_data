@@ -1,0 +1,2518 @@
+{
+    "states_list": [
+        "All India",
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jharkhand",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Odisha",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal",
+        "Delhi",
+        "Jammu and Kashmir"
+    ],
+    "state_data": {
+        "All India": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 24.2,
+                    "Std III-V": 27.7,
+                    "Std VI-VIII": 28.6,
+                    "Std IX+": 35.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 33.2,
+                    "Std III-V": 32.9,
+                    "Std VI-VIII": 30.7,
+                    "Std IX+": 33.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 37.0,
+                    "Std III-V": 39.4,
+                    "Std VI-VIII": 38.9,
+                    "Std IX+": 41.1
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 24.2,
+                    "Std III-V": 27.7,
+                    "Std VI-VIII": 28.6,
+                    "Std IX+": 35.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 33.2,
+                    "Std III-V": 32.9,
+                    "Std VI-VIII": 30.7,
+                    "Std IX+": 33.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 37.0,
+                    "Std III-V": 39.4,
+                    "Std VI-VIII": 38.9,
+                    "Std IX+": 41.1
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "29.6%",
+                    "current": "39.5%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "26.7%",
+                    "current": "38.2%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 30.0,
+                    "Girls": 27.2
+                },
+                {
+                    "year": "2020",
+                    "Boys": 33.6,
+                    "Girls": 31.2
+                },
+                {
+                    "year": "2021",
+                    "Boys": 40.3,
+                    "Girls": 37.9
+                }
+            ]
+        },
+        "Andhra Pradesh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.5,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 16.4,
+                    "Std IX+": 18.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.8,
+                    "Std III-V": 21.3,
+                    "Std VI-VIII": 19.5,
+                    "Std IX+": 22.2
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.5,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 16.4,
+                    "Std IX+": 18.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.8,
+                    "Std III-V": 21.3,
+                    "Std VI-VIII": 19.5,
+                    "Std IX+": 22.2
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.5%",
+                    "current": "21.8%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.2%",
+                    "current": "20.1%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.1,
+                    "Girls": 13.6
+                },
+                {
+                    "year": "2020",
+                    "Boys": 16.9,
+                    "Girls": 15.8
+                },
+                {
+                    "year": "2021",
+                    "Boys": 20.3,
+                    "Girls": 21.7
+                }
+            ]
+        },
+        "Arunachal Pradesh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.5,
+                    "Std III-V": 16.5,
+                    "Std VI-VIII": 16.7,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.2,
+                    "Std III-V": 21.5,
+                    "Std VI-VIII": 19.2,
+                    "Std IX+": 23.6
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.5,
+                    "Std III-V": 16.5,
+                    "Std VI-VIII": 16.7,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.2,
+                    "Std III-V": 21.5,
+                    "Std VI-VIII": 19.2,
+                    "Std IX+": 23.6
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.0%",
+                    "current": "22.1%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.9%",
+                    "current": "21.1%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.5,
+                    "Girls": 13.8
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.9,
+                    "Girls": 17.1
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.1,
+                    "Girls": 19.5
+                }
+            ]
+        },
+        "Assam": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 14.2,
+                    "Std VI-VIII": 14.4,
+                    "Std IX+": 19.1
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.6,
+                    "Std III-V": 18.6,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.4,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 21.3,
+                    "Std IX+": 23.4
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 14.2,
+                    "Std VI-VIII": 14.4,
+                    "Std IX+": 19.1
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.6,
+                    "Std III-V": 18.6,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.4,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 21.3,
+                    "Std IX+": 23.4
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.7%",
+                    "current": "22.8%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.9%",
+                    "current": "22.6%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.1,
+                    "Girls": 14.1
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.5,
+                    "Girls": 17.7
+                },
+                {
+                    "year": "2021",
+                    "Boys": 20.7,
+                    "Girls": 19.2
+                }
+            ]
+        },
+        "Bihar": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 15.4,
+                    "Std IX+": 18.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.5,
+                    "Std III-V": 18.7,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 17.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.6,
+                    "Std III-V": 23.1,
+                    "Std VI-VIII": 20.2,
+                    "Std IX+": 23.1
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 15.4,
+                    "Std IX+": 18.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.5,
+                    "Std III-V": 18.7,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 17.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.6,
+                    "Std III-V": 23.1,
+                    "Std VI-VIII": 20.2,
+                    "Std IX+": 23.1
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.6%",
+                    "current": "19.4%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.0%",
+                    "current": "19.5%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 14.7,
+                    "Girls": 14.2
+                },
+                {
+                    "year": "2020",
+                    "Boys": 16.5,
+                    "Girls": 16.7
+                },
+                {
+                    "year": "2021",
+                    "Boys": 19.9,
+                    "Girls": 20.7
+                }
+            ]
+        },
+        "Chhattisgarh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 14.0,
+                    "Std VI-VIII": 16.7,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.4,
+                    "Std III-V": 16.8,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 17.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.5,
+                    "Std III-V": 20.8,
+                    "Std VI-VIII": 21.1,
+                    "Std IX+": 21.0
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 14.0,
+                    "Std VI-VIII": 16.7,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.4,
+                    "Std III-V": 16.8,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 17.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.5,
+                    "Std III-V": 20.8,
+                    "Std VI-VIII": 21.1,
+                    "Std IX+": 21.0
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "14.5%",
+                    "current": "23.5%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.6%",
+                    "current": "21.5%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 14.6,
+                    "Girls": 15.3
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.9,
+                    "Girls": 18.2
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.9,
+                    "Girls": 18.9
+                }
+            ]
+        },
+        "Goa": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 23.9,
+                    "Std III-V": 29.5,
+                    "Std VI-VIII": 30.2,
+                    "Std IX+": 38.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 32.7,
+                    "Std III-V": 31.3,
+                    "Std VI-VIII": 33.7,
+                    "Std IX+": 34.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 40.3,
+                    "Std III-V": 38.9,
+                    "Std VI-VIII": 40.0,
+                    "Std IX+": 39.2
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 23.9,
+                    "Std III-V": 29.5,
+                    "Std VI-VIII": 30.2,
+                    "Std IX+": 38.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 32.7,
+                    "Std III-V": 31.3,
+                    "Std VI-VIII": 33.7,
+                    "Std IX+": 34.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 40.3,
+                    "Std III-V": 38.9,
+                    "Std VI-VIII": 40.0,
+                    "Std IX+": 39.2
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "32.4%",
+                    "current": "41.2%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "26.5%",
+                    "current": "41.2%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 29.1,
+                    "Girls": 29.2
+                },
+                {
+                    "year": "2020",
+                    "Boys": 32.0,
+                    "Girls": 28.2
+                },
+                {
+                    "year": "2021",
+                    "Boys": 42.7,
+                    "Girls": 35.5
+                }
+            ]
+        },
+        "Gujarat": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 8.0,
+                    "Std III-V": 9.3,
+                    "Std VI-VIII": 11.1,
+                    "Std IX+": 13.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 12.4,
+                    "Std III-V": 11.2,
+                    "Std VI-VIII": 12.3,
+                    "Std IX+": 11.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 14.3,
+                    "Std III-V": 14.1,
+                    "Std VI-VIII": 15.6,
+                    "Std IX+": 14.5
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 8.0,
+                    "Std III-V": 9.3,
+                    "Std VI-VIII": 11.1,
+                    "Std IX+": 13.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 12.4,
+                    "Std III-V": 11.2,
+                    "Std VI-VIII": 12.3,
+                    "Std IX+": 11.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 14.3,
+                    "Std III-V": 14.1,
+                    "Std VI-VIII": 15.6,
+                    "Std IX+": 14.5
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "10.8%",
+                    "current": "13.2%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "10.7%",
+                    "current": "15.1%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 10.7,
+                    "Girls": 10.9
+                },
+                {
+                    "year": "2020",
+                    "Boys": 11.9,
+                    "Girls": 11.3
+                },
+                {
+                    "year": "2021",
+                    "Boys": 13.9,
+                    "Girls": 13.1
+                }
+            ]
+        },
+        "Haryana": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 14.7,
+                    "Std IX+": 19.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.7,
+                    "Std III-V": 18.4,
+                    "Std VI-VIII": 15.3,
+                    "Std IX+": 18.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.5,
+                    "Std III-V": 20.0,
+                    "Std VI-VIII": 22.5,
+                    "Std IX+": 23.9
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 14.7,
+                    "Std IX+": 19.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.7,
+                    "Std III-V": 18.4,
+                    "Std VI-VIII": 15.3,
+                    "Std IX+": 18.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.5,
+                    "Std III-V": 20.0,
+                    "Std VI-VIII": 22.5,
+                    "Std IX+": 23.9
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.5%",
+                    "current": "19.9%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.5%",
+                    "current": "22.5%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.5,
+                    "Girls": 14.4
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.5,
+                    "Girls": 16.8
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.6,
+                    "Girls": 19.6
+                }
+            ]
+        },
+        "Himachal Pradesh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.8,
+                    "Std III-V": 16.1,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.3
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.6,
+                    "Std III-V": 17.3,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 20.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.4,
+                    "Std III-V": 20.7,
+                    "Std VI-VIII": 22.0,
+                    "Std IX+": 23.3
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.8,
+                    "Std III-V": 16.1,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.3
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.6,
+                    "Std III-V": 17.3,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 20.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.4,
+                    "Std III-V": 20.7,
+                    "Std VI-VIII": 22.0,
+                    "Std IX+": 23.3
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.2%",
+                    "current": "20.7%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.7%",
+                    "current": "21.9%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.2,
+                    "Girls": 13.4
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.5,
+                    "Girls": 17.6
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.3,
+                    "Girls": 20.5
+                }
+            ]
+        },
+        "Jharkhand": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.0,
+                    "Std III-V": 17.8,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 18.2
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.6,
+                    "Std III-V": 20.3,
+                    "Std VI-VIII": 19.2,
+                    "Std IX+": 22.4
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.0,
+                    "Std III-V": 17.8,
+                    "Std VI-VIII": 15.5,
+                    "Std IX+": 18.2
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.6,
+                    "Std III-V": 20.3,
+                    "Std VI-VIII": 19.2,
+                    "Std IX+": 22.4
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "17.3%",
+                    "current": "23.1%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.0%",
+                    "current": "22.1%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.0,
+                    "Girls": 13.3
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.2,
+                    "Girls": 16.2
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.4,
+                    "Girls": 18.4
+                }
+            ]
+        },
+        "Kerala": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 13.9,
+                    "Std VI-VIII": 15.6,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.1,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 17.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.3,
+                    "Std III-V": 19.2,
+                    "Std VI-VIII": 23.0,
+                    "Std IX+": 20.8
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 13.9,
+                    "Std VI-VIII": 15.6,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.1,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 17.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.3,
+                    "Std III-V": 19.2,
+                    "Std VI-VIII": 23.0,
+                    "Std IX+": 20.8
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "14.4%",
+                    "current": "21.7%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.8%",
+                    "current": "20.5%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 14.9,
+                    "Girls": 16.1
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.4,
+                    "Girls": 18.4
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.6,
+                    "Girls": 19.9
+                }
+            ]
+        },
+        "Madhya Pradesh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 26.7,
+                    "Std III-V": 30.5,
+                    "Std VI-VIII": 30.1,
+                    "Std IX+": 38.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 38.2,
+                    "Std III-V": 32.7,
+                    "Std VI-VIII": 29.5,
+                    "Std IX+": 34.3
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 40.2,
+                    "Std III-V": 42.8,
+                    "Std VI-VIII": 38.3,
+                    "Std IX+": 44.8
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 26.7,
+                    "Std III-V": 30.5,
+                    "Std VI-VIII": 30.1,
+                    "Std IX+": 38.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 38.2,
+                    "Std III-V": 32.7,
+                    "Std VI-VIII": 29.5,
+                    "Std IX+": 34.3
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 40.2,
+                    "Std III-V": 42.8,
+                    "Std VI-VIII": 38.3,
+                    "Std IX+": 44.8
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "29.3%",
+                    "current": "43.3%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "29.9%",
+                    "current": "37.0%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 28.5,
+                    "Girls": 25.9
+                },
+                {
+                    "year": "2020",
+                    "Boys": 34.8,
+                    "Girls": 32.0
+                },
+                {
+                    "year": "2021",
+                    "Boys": 38.7,
+                    "Girls": 43.3
+                }
+            ]
+        },
+        "Maharashtra": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.1,
+                    "Std VI-VIII": 15.2,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.7,
+                    "Std III-V": 19.3,
+                    "Std VI-VIII": 15.8,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.7,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 23.1,
+                    "Std IX+": 24.0
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.1,
+                    "Std VI-VIII": 15.2,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.7,
+                    "Std III-V": 19.3,
+                    "Std VI-VIII": 15.8,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.7,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 23.1,
+                    "Std IX+": 24.0
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.7%",
+                    "current": "19.8%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.2%",
+                    "current": "18.8%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.5,
+                    "Girls": 14.6
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.2,
+                    "Girls": 17.8
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.7,
+                    "Girls": 21.5
+                }
+            ]
+        },
+        "Manipur": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.1,
+                    "Std III-V": 13.8,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.4,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 18.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.4,
+                    "Std III-V": 21.2,
+                    "Std VI-VIII": 22.8,
+                    "Std IX+": 24.3
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.1,
+                    "Std III-V": 13.8,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 19.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.4,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 18.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.4,
+                    "Std III-V": 21.2,
+                    "Std VI-VIII": 22.8,
+                    "Std IX+": 24.3
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.5%",
+                    "current": "20.6%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.7%",
+                    "current": "22.2%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.1,
+                    "Girls": 15.6
+                },
+                {
+                    "year": "2020",
+                    "Boys": 16.7,
+                    "Girls": 16.7
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.1,
+                    "Girls": 20.7
+                }
+            ]
+        },
+        "Meghalaya": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.4,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 17.0,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.9,
+                    "Std III-V": 17.1,
+                    "Std VI-VIII": 16.3,
+                    "Std IX+": 17.3
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.3,
+                    "Std III-V": 23.0,
+                    "Std VI-VIII": 21.0,
+                    "Std IX+": 23.7
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.4,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 17.0,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.9,
+                    "Std III-V": 17.1,
+                    "Std VI-VIII": 16.3,
+                    "Std IX+": 17.3
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.3,
+                    "Std III-V": 23.0,
+                    "Std VI-VIII": 21.0,
+                    "Std IX+": 23.7
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.6%",
+                    "current": "22.0%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.7%",
+                    "current": "21.3%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 17.6,
+                    "Girls": 14.0
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.9,
+                    "Girls": 18.1
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.4,
+                    "Girls": 19.3
+                }
+            ]
+        },
+        "Mizoram": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 14.5,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.0,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.5,
+                    "Std III-V": 20.9,
+                    "Std VI-VIII": 21.6,
+                    "Std IX+": 24.1
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 14.1,
+                    "Std III-V": 14.5,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.0,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.5,
+                    "Std III-V": 20.9,
+                    "Std VI-VIII": 21.6,
+                    "Std IX+": 24.1
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "14.6%",
+                    "current": "23.1%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.1%",
+                    "current": "19.2%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.8,
+                    "Girls": 15.5
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.4,
+                    "Girls": 15.9
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.0,
+                    "Girls": 19.0
+                }
+            ]
+        },
+        "Nagaland": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 14.7,
+                    "Std VI-VIII": 15.7,
+                    "Std IX+": 18.4
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.7,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.8,
+                    "Std III-V": 21.4,
+                    "Std VI-VIII": 20.4,
+                    "Std IX+": 22.0
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.2,
+                    "Std III-V": 14.7,
+                    "Std VI-VIII": 15.7,
+                    "Std IX+": 18.4
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 19.7,
+                    "Std III-V": 18.8,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.8,
+                    "Std III-V": 21.4,
+                    "Std VI-VIII": 20.4,
+                    "Std IX+": 22.0
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "14.9%",
+                    "current": "22.2%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.5%",
+                    "current": "19.6%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.8,
+                    "Girls": 16.1
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.4,
+                    "Girls": 16.2
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.5,
+                    "Girls": 18.8
+                }
+            ]
+        },
+        "Odisha": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.6,
+                    "Std III-V": 15.4,
+                    "Std VI-VIII": 14.0,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.2,
+                    "Std III-V": 18.9,
+                    "Std VI-VIII": 16.2,
+                    "Std IX+": 18.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.1,
+                    "Std III-V": 23.1,
+                    "Std VI-VIII": 22.7,
+                    "Std IX+": 21.5
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.6,
+                    "Std III-V": 15.4,
+                    "Std VI-VIII": 14.0,
+                    "Std IX+": 20.7
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.2,
+                    "Std III-V": 18.9,
+                    "Std VI-VIII": 16.2,
+                    "Std IX+": 18.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.1,
+                    "Std III-V": 23.1,
+                    "Std VI-VIII": 22.7,
+                    "Std IX+": 21.5
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.1%",
+                    "current": "22.0%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.0%",
+                    "current": "20.9%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.8,
+                    "Girls": 13.5
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.0,
+                    "Girls": 16.4
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.7,
+                    "Girls": 19.9
+                }
+            ]
+        },
+        "Punjab": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 15.6,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.2,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 18.2,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.0,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 18.9,
+                    "Std IX+": 23.8
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 15.6,
+                    "Std VI-VIII": 16.1,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.2,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 18.2,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.0,
+                    "Std III-V": 21.6,
+                    "Std VI-VIII": 18.9,
+                    "Std IX+": 23.8
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.0%",
+                    "current": "19.9%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.0%",
+                    "current": "20.3%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.5,
+                    "Girls": 14.6
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.6,
+                    "Girls": 17.6
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.1,
+                    "Girls": 21.9
+                }
+            ]
+        },
+        "Rajasthan": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.6,
+                    "Std III-V": 15.9,
+                    "Std VI-VIII": 16.4,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.3,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 16.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.0,
+                    "Std III-V": 19.7,
+                    "Std VI-VIII": 20.7,
+                    "Std IX+": 21.7
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.6,
+                    "Std III-V": 15.9,
+                    "Std VI-VIII": 16.4,
+                    "Std IX+": 19.2
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 16.3,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 16.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.0,
+                    "Std III-V": 19.7,
+                    "Std VI-VIII": 20.7,
+                    "Std IX+": 21.7
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.4%",
+                    "current": "19.9%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.2%",
+                    "current": "19.1%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.3,
+                    "Girls": 14.2
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.9,
+                    "Girls": 15.6
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.5,
+                    "Girls": 19.3
+                }
+            ]
+        },
+        "Sikkim": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.8,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 18.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.3,
+                    "Std III-V": 18.7,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 18.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.0,
+                    "Std III-V": 22.4,
+                    "Std VI-VIII": 22.2,
+                    "Std IX+": 20.4
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.8,
+                    "Std III-V": 14.6,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 18.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.3,
+                    "Std III-V": 18.7,
+                    "Std VI-VIII": 17.5,
+                    "Std IX+": 18.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.0,
+                    "Std III-V": 22.4,
+                    "Std VI-VIII": 22.2,
+                    "Std IX+": 20.4
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.7%",
+                    "current": "19.4%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.6%",
+                    "current": "20.3%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.9,
+                    "Girls": 15.1
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.9,
+                    "Girls": 15.9
+                },
+                {
+                    "year": "2021",
+                    "Boys": 19.9,
+                    "Girls": 19.3
+                }
+            ]
+        },
+        "Tamil Nadu": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.9,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 15.7,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.4,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 18.1,
+                    "Std IX+": 17.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.2,
+                    "Std III-V": 21.0,
+                    "Std VI-VIII": 20.3,
+                    "Std IX+": 21.7
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.9,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 15.7,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.4,
+                    "Std III-V": 19.1,
+                    "Std VI-VIII": 18.1,
+                    "Std IX+": 17.9
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.2,
+                    "Std III-V": 21.0,
+                    "Std VI-VIII": 20.3,
+                    "Std IX+": 21.7
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.2%",
+                    "current": "21.5%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.6%",
+                    "current": "21.7%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 14.6,
+                    "Girls": 15.6
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.3,
+                    "Girls": 16.1
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.8,
+                    "Girls": 19.1
+                }
+            ]
+        },
+        "Telangana": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 15.8,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.2,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 15.9,
+                    "Std IX+": 19.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.0,
+                    "Std III-V": 23.0,
+                    "Std VI-VIII": 19.5,
+                    "Std IX+": 21.4
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 15.8,
+                    "Std VI-VIII": 16.6,
+                    "Std IX+": 20.9
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.2,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 15.9,
+                    "Std IX+": 19.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 21.0,
+                    "Std III-V": 23.0,
+                    "Std VI-VIII": 19.5,
+                    "Std IX+": 21.4
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.3%",
+                    "current": "20.4%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.1%",
+                    "current": "19.8%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.4,
+                    "Girls": 14.4
+                },
+                {
+                    "year": "2020",
+                    "Boys": 17.7,
+                    "Girls": 16.9
+                },
+                {
+                    "year": "2021",
+                    "Boys": 23.7,
+                    "Girls": 20.1
+                }
+            ]
+        },
+        "Tripura": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.8,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 17.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.9,
+                    "Std III-V": 16.3,
+                    "Std VI-VIII": 17.8,
+                    "Std IX+": 16.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.3,
+                    "Std III-V": 22.1,
+                    "Std VI-VIII": 21.9,
+                    "Std IX+": 22.8
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 11.8,
+                    "Std III-V": 15.3,
+                    "Std VI-VIII": 16.0,
+                    "Std IX+": 17.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.9,
+                    "Std III-V": 16.3,
+                    "Std VI-VIII": 17.8,
+                    "Std IX+": 16.8
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.3,
+                    "Std III-V": 22.1,
+                    "Std VI-VIII": 21.9,
+                    "Std IX+": 22.8
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.5%",
+                    "current": "19.2%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "14.8%",
+                    "current": "22.6%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.1,
+                    "Girls": 16.0
+                },
+                {
+                    "year": "2020",
+                    "Boys": 19.1,
+                    "Girls": 15.9
+                },
+                {
+                    "year": "2021",
+                    "Boys": 21.8,
+                    "Girls": 18.8
+                }
+            ]
+        },
+        "Uttar Pradesh": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.0,
+                    "Std III-V": 15.6,
+                    "Std VI-VIII": 15.8,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.0,
+                    "Std III-V": 18.2,
+                    "Std VI-VIII": 17.3,
+                    "Std IX+": 18.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.9,
+                    "Std III-V": 22.7,
+                    "Std VI-VIII": 19.6,
+                    "Std IX+": 22.7
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.0,
+                    "Std III-V": 15.6,
+                    "Std VI-VIII": 15.8,
+                    "Std IX+": 19.8
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.0,
+                    "Std III-V": 18.2,
+                    "Std VI-VIII": 17.3,
+                    "Std IX+": 18.0
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 20.9,
+                    "Std III-V": 22.7,
+                    "Std VI-VIII": 19.6,
+                    "Std IX+": 22.7
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "17.0%",
+                    "current": "22.8%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.9%",
+                    "current": "20.4%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.2,
+                    "Girls": 13.7
+                },
+                {
+                    "year": "2020",
+                    "Boys": 16.8,
+                    "Girls": 18.1
+                },
+                {
+                    "year": "2021",
+                    "Boys": 20.2,
+                    "Girls": 21.4
+                }
+            ]
+        },
+        "Uttarakhand": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.1,
+                    "Std III-V": 18.4,
+                    "Std VI-VIII": 17.1,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.9,
+                    "Std III-V": 21.4,
+                    "Std VI-VIII": 22.5,
+                    "Std IX+": 20.6
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.0,
+                    "Std III-V": 15.7,
+                    "Std VI-VIII": 16.8,
+                    "Std IX+": 20.6
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.1,
+                    "Std III-V": 18.4,
+                    "Std VI-VIII": 17.1,
+                    "Std IX+": 19.6
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.9,
+                    "Std III-V": 21.4,
+                    "Std VI-VIII": 22.5,
+                    "Std IX+": 20.6
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.2%",
+                    "current": "22.3%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.5%",
+                    "current": "22.0%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 17.1,
+                    "Girls": 14.4
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.8,
+                    "Girls": 17.8
+                },
+                {
+                    "year": "2021",
+                    "Boys": 20.3,
+                    "Girls": 21.9
+                }
+            ]
+        },
+        "West Bengal": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.7,
+                    "Std III-V": 16.4,
+                    "Std VI-VIII": 14.9,
+                    "Std IX+": 18.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.1,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 15.0,
+                    "Std IX+": 17.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.9,
+                    "Std III-V": 19.7,
+                    "Std VI-VIII": 20.5,
+                    "Std IX+": 20.4
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 13.7,
+                    "Std III-V": 16.4,
+                    "Std VI-VIII": 14.9,
+                    "Std IX+": 18.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 17.1,
+                    "Std III-V": 18.1,
+                    "Std VI-VIII": 15.0,
+                    "Std IX+": 17.7
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 19.9,
+                    "Std III-V": 19.7,
+                    "Std VI-VIII": 20.5,
+                    "Std IX+": 20.4
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "16.6%",
+                    "current": "22.1%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "15.7%",
+                    "current": "20.9%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 16.6,
+                    "Girls": 14.0
+                },
+                {
+                    "year": "2020",
+                    "Boys": 16.6,
+                    "Girls": 17.0
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.1,
+                    "Girls": 20.6
+                }
+            ]
+        },
+        "Delhi": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 27.7,
+                    "Std III-V": 28.1,
+                    "Std VI-VIII": 33.0,
+                    "Std IX+": 41.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 38.2,
+                    "Std III-V": 36.2,
+                    "Std VI-VIII": 35.7,
+                    "Std IX+": 33.4
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 36.6,
+                    "Std III-V": 42.5,
+                    "Std VI-VIII": 40.7,
+                    "Std IX+": 41.6
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 27.7,
+                    "Std III-V": 28.1,
+                    "Std VI-VIII": 33.0,
+                    "Std IX+": 41.0
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 38.2,
+                    "Std III-V": 36.2,
+                    "Std VI-VIII": 35.7,
+                    "Std IX+": 33.4
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 36.6,
+                    "Std III-V": 42.5,
+                    "Std VI-VIII": 40.7,
+                    "Std IX+": 41.6
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "30.4%",
+                    "current": "44.7%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "30.6%",
+                    "current": "44.3%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 34.4,
+                    "Girls": 30.7
+                },
+                {
+                    "year": "2020",
+                    "Boys": 33.5,
+                    "Girls": 36.0
+                },
+                {
+                    "year": "2021",
+                    "Boys": 43.4,
+                    "Girls": 44.1
+                }
+            ]
+        },
+        "Jammu and Kashmir": {
+            "overview_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 14.9,
+                    "Std VI-VIII": 14.3,
+                    "Std IX+": 19.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.3,
+                    "Std III-V": 19.5,
+                    "Std VI-VIII": 15.0,
+                    "Std IX+": 17.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.8,
+                    "Std III-V": 20.8,
+                    "Std VI-VIII": 21.3,
+                    "Std IX+": 20.0
+                }
+            ],
+            "growth_data": [
+                {
+                    "year": "2018",
+                    "Std I-II": 12.9,
+                    "Std III-V": 14.9,
+                    "Std VI-VIII": 14.3,
+                    "Std IX+": 19.5
+                },
+                {
+                    "year": "2020",
+                    "Std I-II": 18.3,
+                    "Std III-V": 19.5,
+                    "Std VI-VIII": 15.0,
+                    "Std IX+": 17.1
+                },
+                {
+                    "year": "2021",
+                    "Std I-II": 18.8,
+                    "Std III-V": 20.8,
+                    "Std VI-VIII": 21.3,
+                    "Std IX+": 20.0
+                }
+            ],
+            "efficiency_data": [
+                {
+                    "metric": "Govt Schools",
+                    "previous": "15.4%",
+                    "current": "21.1%"
+                },
+                {
+                    "metric": "Private Schools",
+                    "previous": "13.7%",
+                    "current": "21.7%"
+                },
+                {
+                    "metric": "Overall Average",
+                    "previous": "N/A",
+                    "current": "N/A"
+                }
+            ],
+            "reliability_data": [
+                {
+                    "year": "2018",
+                    "Boys": 15.8,
+                    "Girls": 15.7
+                },
+                {
+                    "year": "2020",
+                    "Boys": 18.8,
+                    "Girls": 16.3
+                },
+                {
+                    "year": "2021",
+                    "Boys": 22.4,
+                    "Girls": 19.1
+                }
+            ]
+        }
+    },
+    "top_states": [
+        {
+            "State": "Delhi",
+            "Dependency": 43.75
+        },
+        {
+            "State": "Madhya Pradesh",
+            "Dependency": 41.0
+        },
+        {
+            "State": "Goa",
+            "Dependency": 39.1
+        },
+        {
+            "State": "Manipur",
+            "Dependency": 21.9
+        },
+        {
+            "State": "Himachal Pradesh",
+            "Dependency": 21.9
+        }
+    ]
+}

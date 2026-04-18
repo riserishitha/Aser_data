@@ -1,0 +1,31 @@
+================================================
+    DASHBOARD OVERVIEW & PRESENTATION GUIDE
+================================================
+
+This file is designed for you to quickly copy/paste or read from when presenting this project in your portfolio, to stakeholders, or simply explaining what you built.
+
+1. THE PROBLEM
+The ASER Education data contains a massive amount of unrefined historical metrics spanning thousands of rows. It is very difficult to glance at a spreadsheet and understand whether tuition dependency is increasing, whether government schools are catching up to private schools, or which specific states are adopting external tuitions the most.
+
+2. THE SOLUTION (EduPulse Dashboard)
+We built a professional, reactive Dashboard that acts as a central hub for educational insights. It ingests raw static Excel data and automatically translates it into human-readable visual KPI metrics.
+
+3. KEY DASHBOARD SECTIONS
+----------------------------------------
+- Global Filter (Top Right): 
+  Allows users to cleanly wipe and rebuild the page's data by selecting a specific State context instead of staring at a massive "All India" average.
+
+- Tuition Enrollment Overview (Top Left):
+  This clustered Bar Chart makes it incredibly easy to see if higher-grade students naturally require more supplementary tuition than primary-grade students across varying years.
+
+- Quick Insights (Top Right):
+  Provides "At-A-Glance" highlights. Instead of forcing the user to calculate the math manually, these widgets flatly state what grade improved the most, and which demographic saw lower participation numbers.
+
+- Is Tuition Dependency Growing? (Lower Left):
+  A line graph providing a clean trend-line visually validating whether the numbers are genuinely scaling upwards over time across respective grades.
+
+- Discrepancies in School Types (Lower Middle):
+  A clean textual breakdown tracking exactly how Government institution averages measure up against Private institution averages.
+
+- Top 5 States by General Tuition Dependency (Bottom):
+  A horizontal geographical bar chart comparing the highest overall dependency states, helping stakeholders directly pinpoint which regions might need intervention or further analytical focus.
